@@ -1,0 +1,12 @@
+[device.screen]
+games = [
+    { name = "nishuihan", url = "192.168.1.2:5613" },
+]
+
+[device.mouse]
+port = "COM4"
+baud_rate = 115200
+
+[device.keyboard]
+port = "COM4"
+baud_rate = 115200
